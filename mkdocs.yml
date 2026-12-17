@@ -1,0 +1,27 @@
+site_name: Actividad 2.1 - Despliegue de sitios estáticos
+site_description: Documentación de los ejercicios 1B, 2B, 3B y 4B de la Actividad 2.1
+site_author: Héctor Morán
+
+# Directorios por defecto
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.top
+    - content.code.copy
+
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B (S3): ejercicio1B.md
+  - Ejercicio 2B (Amplify con Git): ejercicio2B.md
+  - Ejercicio 3B (Amplify sin Git): ejercicio3B.md
+  - Ejercicio 4B (S3, Amplify y CloudFront): ejercicio4B.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
